@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Place Marina Restaurant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#111827;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.navbar a:hover{
+color:#22c55e;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:140px 20px;
+background:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4") center/cover;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+color:#e2e8f0;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+background:#22c55e;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#16a34a;
+}
+
+/* MENU */
+
+.menu{
+padding:60px 20px;
+text-align:center;
+}
+
+.menu-container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.menu-item{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:250px;
+box-shadow:0 6px 15px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.menu-item:hover{
+transform:translateY(-8px);
+}
+
+.menu-item h3{
+margin-bottom:10px;
+}
+
+/* ABOUT */
+
+.about{
+padding:60px 20px;
+text-align:center;
+background:#1e293b;
+}
+
+.about p{
+max-width:600px;
+margin:auto;
+color:#cbd5e1;
+}
+
+/* REVIEWS */
+
+.reviews{
+padding:60px 20px;
+text-align:center;
+}
+
+.review-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.review{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:250px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:60px 20px;
+text-align:center;
+background:#1e293b;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:20px;
+background:#111827;
+font-size:14px;
+color:#94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+
+.menu-container{
+flex-direction:column;
+align-items:center;
+}
+
+.review-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div><strong>Place Marina</strong></div>
+
+<div>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Place Marina Restaurant</h1>
+<p>Fresh seafood & grilled specialties by the marina</p>
+
+<a href="https://wa.me/971500004433" class="btn">
+Order on WhatsApp
+</a>
+
+</div>
+
+<!-- MENU -->
+
+<div class="menu" id="menu">
+
+<h2>Popular Dishes</h2>
+
+<div class="menu-container">
+
+<div class="menu-item">
+<h3>Grilled Chicken</h3>
+<p>Juicy grilled chicken with signature spices</p>
+</div>
+
+<div class="menu-item">
+<h3>Seafood Pasta</h3>
+<p>Fresh pasta with premium seafood</p>
+</div>
+
+<div class="menu-item">
+<h3>Mixed Grill</h3>
+<p>Combination of grilled meats served hot</p>
+</div>
+
+<div class="menu-item">
+<h3>Classic Burger</h3>
+<p>Beef burger with cheese and fresh veggies</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<div class="about">
+
+<h2>About Place Marina</h2>
+
+<p>
+Place Marina Restaurant offers delicious grilled dishes,
+fresh seafood and a relaxing dining experience near the marina.
+Perfect for family dinners and casual gatherings.
+</p>
+
+</div>
+
+<!-- REVIEWS -->
+
+<div class="reviews" id="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="review-container">
+
+<div class="review">
+⭐️⭐️⭐️⭐️⭐️  
+<p>Amazing food and beautiful atmosphere!</p>
+</div>
+
+<div class="review">
+⭐️⭐️⭐️⭐️⭐️  
+<p>Best seafood pasta I’ve had in the marina area.</p>
+</div>
+
+<div class="review">
+⭐️⭐️⭐️⭐️⭐️  
+<p>Great service and fast WhatsApp ordering.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="contact" id="contact">
+
+<h2>Visit Us</h2>
+
+<p>📍 Marina Area, UAE</p>
+<p>📞 +971 500008657</p>
+<p>🕒 Open Daily: 11 AM – 11 PM</p>
+
+<a href="https://wa.me/971500004433" class="btn">
+Reserve a Table
+</a>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+© 2026 Place Marina Restaurant | Demo Website by Shafi Digital Solutions
+</div>
+
+</body>
+</html>
